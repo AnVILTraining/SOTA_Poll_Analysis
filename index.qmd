@@ -1,8 +1,10 @@
 ---
-title: "**AnVIL SOTA Poll Analysis**"
+title: "**AnVIL SOTA Poll Analysis: 2026**"
 output:
   html_document
 ---
+
+<!-- Swap out year as needed -->
 
 {{< include 2026/awareness.qmd >}}
 

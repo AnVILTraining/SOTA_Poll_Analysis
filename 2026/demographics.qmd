@@ -1,5 +1,3 @@
----
-title: "**AnVIL SOTA Poll 2026: Demographics**"
----
+## **Demographics** 
 
 Coming soon.
