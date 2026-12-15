@@ -1,31 +1,26 @@
 project:
   type: website
   output-dir: docs
-  
+
 website:
-  title: "OTTR Template Website"
+  title: "SOTA Polls"
+  favicon: assets/AnVIL/anvil_favicon.ico
   navbar:
+    logo: assets/AnVIL/logo-anvil-img.png
     left:
-    - text: ""
-      href: index.qmd
-      icon: fa-home
-    - text: 1. Setup
-      href: setup.qmd
-    - text: 2. Hosting
-      href: hosting.qmd
-    - text: Editing
-      href: editing.qmd
-    - text: 3. Style
-      href: style.qmd
-    - text: 4. Git Actions
-      href: git_actions.qmd
-    - text: More ottr docs
-      href: https://www.ottrproject.org/
+    - text: "2026"
+      menu:
+        - text: Awareness
+          href: 2026/awareness.qmd
+        - text: Demographics
+          href: 2026/demographics.qmd
+    - text: AnVIL Training Home
+      href: https://training.anvilproject.org/
+      target: _blank
 
 format:
   html:
-    theme: cosmo
-    css:
-      - assets/style_config_default.css
-      - assets/style.css
+    theme: [yeti, assets/AnVIL/anvil.scss]
+    backgroundcolor: "#F6F7F4"
+    css: styles.css
     toc: true
