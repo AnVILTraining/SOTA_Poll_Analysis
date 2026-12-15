@@ -1,0 +1,40 @@
+## Database connection
+
+```{r}
+library(tidyverse)
+library(surveydown)
+```
+
+### Gather Data
+
+You will need a Supabase-derived `.env` file in the working directory to connect.
+
+```{r}
+db <- sd_db_connect()
+data <- sd_get_data(db)
+```
+
+```{r}
+# Keep only consented responses
+data <- data |> filter(consent == "1")
+```
+
+
+
+
+
+
+
+
+
+
+
+## Session Info
+
+<details><summary>Session Info</summary>
+
+```{r}
+sessionInfo()
+```
+
+</details>
