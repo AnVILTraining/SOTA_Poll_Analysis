@@ -24,3 +24,7 @@ glyphicons
 repo
 RStudio
 ottrproject
+AnVIL
+qmd
+SOTA
+Supabase
